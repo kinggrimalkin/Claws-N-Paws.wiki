@@ -1,6 +1,6 @@
 # 💎Mods
 
-### [Name](n/a) - Author(s)
+**[Name](n/a)** - _Author(s)_
 > [!NOTE]
 > N/a
 
@@ -19,7 +19,7 @@
 ***
 # 💾Datapacks
 
-### [Name](n/a) - Author(s)
+**[Name](n/a)** - _Author(s)_
 > [!NOTE]
 > N/a
 
@@ -39,7 +39,7 @@
 ***
 # 📦Resource Packs
 
-### [Name](n/a) - Author(s)
+**[Name](n/a)** - _Author(s)_
 > [!NOTE]
 > N/a
 
@@ -59,4 +59,4 @@
 ***
 # 🎨Textures
 
-* [Textures](n/a) - Authors
+* **[Name](n/a)** - _Author(s)_
