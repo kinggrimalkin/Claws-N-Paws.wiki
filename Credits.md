@@ -1,4 +1,4 @@
-## 💎MODS
+## 💎Mods
 
 * **[Mod](n/a)** - Author(s)
 
@@ -9,12 +9,12 @@
 
 
 ***
-## 📦RESOURCE PACKS
+## 📦Resource Packs
 
 * **[Resource](n/a)** - Author(s)
 
 
 ***
-## 🎨TEXTURES
+## 🎨Textures
 
 * **[Textures](n/a)** - Authors
