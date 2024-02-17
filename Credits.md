@@ -1,4 +1,4 @@
-## 💎Mods
+# 💎Mods
 
 ### [Name](n/a) - Author(s)
 > [!NOTE]
@@ -17,27 +17,7 @@
 > N/a
 
 ***
-## 💾Datapacks
-
-### [Name](n/a) - Author(s)
-> [!NOTE]
-> N/a
-
-> [!TIP]
-> N/a
-
-> [!IMPORTANT]
-> N/a
-
-> [!WARNING]
-> N/a
-
-> [!CAUTION]
-> N/a
-
-
-***
-## 📦Resource Packs
+# 💾Datapacks
 
 ### [Name](n/a) - Author(s)
 > [!NOTE]
@@ -57,6 +37,26 @@
 
 
 ***
-## 🎨Textures
+# 📦Resource Packs
 
-### [Textures](n/a) - Authors
+### [Name](n/a) - Author(s)
+> [!NOTE]
+> N/a
+
+> [!TIP]
+> N/a
+
+> [!IMPORTANT]
+> N/a
+
+> [!WARNING]
+> N/a
+
+> [!CAUTION]
+> N/a
+
+
+***
+# 🎨Textures
+
+* [Textures](n/a) - Authors
