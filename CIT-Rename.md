@@ -1,19 +1,41 @@
-## Elytra
-- `Names` | `Names`
-- `Name`
+## 🦋Elytra
 
-## Creatures
-- Mob - `Names` | `Names`
-- Mob - `Name`
+`Names` | `Names`
 
-## Decorations
-- Item - `Names` | `Names`
-- Item - `Name`
+`Name`
 
-## Boats
-- Item - `Names` | `Names`
-- Item - `Name`
+## 🐇Creatures
 
-## Shields
-- Item - `Names` | `Names`
-- Item - `Name`
+`Names` | `Names`
+
+`Name`
+
+## 🛕Decorations
+
+`Names` | `Names`
+
+`Name`
+
+## ⚓Boats
+
+`Names` | `Names`
+
+`Name`
+
+## ⛑️Armor
+
+`Names` | `Names`
+
+`Name`
+
+## 🛡️Shields
+
+`Names` | `Names`
+
+`Name`
+
+## ⛏️Tools
+
+`Names` | `Names`
+
+`Name`
