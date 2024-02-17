@@ -1,6 +1,10 @@
 ## Elytra
-- Item - `Names` | `Names`
-- Item - `Name`
+- `Names` | `Names`
+- `Name`
+
+## Creatures
+- Mob - `Names` | `Names`
+- Mob - `Name`
 
 ## Decorations
 - Item - `Names` | `Names`
