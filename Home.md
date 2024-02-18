@@ -1,1 +1,1 @@
-Welcome to the Claws-N-Paws wiki!
+Info here
